@@ -7,7 +7,8 @@
  */
 export function drawImage(ctx) {
   const img = new Image()
-  img.src = 'https://fastly.picsum.photos/id/454/400/300.jpg?hmac=1bl3dwhodO9L67DJhDEo6zThbt-xMAIIYkWx3oX2zrI'
+  img.src =
+    'https://fastly.picsum.photos/id/454/400/300.jpg?hmac=1bl3dwhodO9L67DJhDEo6zThbt-xMAIIYkWx3oX2zrI'
   img.onload = function () {
     // 3参数版本 - 简单绘制
     // 在对应位置按照全尺寸进行绘制

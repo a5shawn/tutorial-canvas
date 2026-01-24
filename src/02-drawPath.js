@@ -14,53 +14,53 @@
  */
 export function drawPath(ctx) {
   // 绘制三角形并填充
-  ctx.beginPath();
-  ctx.moveTo(50, 50);
-  ctx.lineTo(150, 50);
-  ctx.lineTo(100, 150);
-  ctx.closePath();
-  ctx.fillStyle = "lightgreen";
-  ctx.fill();
+  ctx.beginPath()
+  ctx.moveTo(50, 50)
+  ctx.lineTo(150, 50)
+  ctx.lineTo(100, 150)
+  ctx.closePath()
+  ctx.fillStyle = 'lightgreen'
+  ctx.fill()
 
   // 绘制菱形并描边
-  ctx.beginPath();
-  ctx.moveTo(250, 100);
-  ctx.lineTo(300, 50);
-  ctx.lineTo(350, 100);
-  ctx.lineTo(300, 150);
-  ctx.closePath();
-  ctx.strokeStyle = "orange";
-  ctx.lineWidth = 4;
-  ctx.stroke();
+  ctx.beginPath()
+  ctx.moveTo(250, 100)
+  ctx.lineTo(300, 50)
+  ctx.lineTo(350, 100)
+  ctx.lineTo(300, 150)
+  ctx.closePath()
+  ctx.strokeStyle = 'orange'
+  ctx.lineWidth = 4
+  ctx.stroke()
 
   // 绘制圆形并填充
-  ctx.beginPath();
-  ctx.arc(500, 100, 50, 0, Math.PI * 2);
-  ctx.fillStyle = "purple";
-  ctx.fill();
+  ctx.beginPath()
+  ctx.arc(500, 100, 50, 0, Math.PI * 2)
+  ctx.fillStyle = 'purple'
+  ctx.fill()
 
   // 绘制圆弧并描边(arcTo)
-  ctx.beginPath();
-  ctx.moveTo(600, 100);
-  ctx.lineTo(700, 100);
-  ctx.arcTo(750, 150, 700, 200, 50);
-  ctx.strokeStyle = "blue";
-  ctx.lineWidth = 2;
-  ctx.stroke();
+  ctx.beginPath()
+  ctx.moveTo(600, 100)
+  ctx.lineTo(700, 100)
+  ctx.arcTo(750, 150, 700, 200, 50)
+  ctx.strokeStyle = 'blue'
+  ctx.lineWidth = 2
+  ctx.stroke()
 
   // 绘制二次贝塞尔曲线
-  ctx.beginPath();
-  ctx.moveTo(100, 300);
-  ctx.quadraticCurveTo(200, 200, 300, 300);
-  ctx.strokeStyle = "brown";
-  ctx.lineWidth = 3;
-  ctx.stroke();
+  ctx.beginPath()
+  ctx.moveTo(100, 300)
+  ctx.quadraticCurveTo(200, 200, 300, 300)
+  ctx.strokeStyle = 'brown'
+  ctx.lineWidth = 3
+  ctx.stroke()
 
   // 绘制三次贝塞尔曲线
-  ctx.beginPath();
-  ctx.moveTo(400, 300);
-  ctx.bezierCurveTo(450, 200, 550, 400, 600, 300);
-  ctx.strokeStyle = "red";
-  ctx.lineWidth = 3;
-  ctx.stroke();
+  ctx.beginPath()
+  ctx.moveTo(400, 300)
+  ctx.bezierCurveTo(450, 200, 550, 400, 600, 300)
+  ctx.strokeStyle = 'red'
+  ctx.lineWidth = 3
+  ctx.stroke()
 }

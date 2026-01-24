@@ -16,7 +16,7 @@
  */
 export function setStyle(ctx) {
   // 设置填充样式 - fillStyle
-  ctx.fillStyle = '#FF6B6B'  // 十六进制颜色
+  ctx.fillStyle = '#FF6B6B' // 十六进制颜色
   ctx.fillRect(10, 10, 100, 50)
 
   // 使用rgb颜色
@@ -47,7 +47,7 @@ export function setStyle(ctx) {
   // 设置线帽样式 - lineCap
   ctx.strokeStyle = '#000000'
   ctx.lineWidth = 10
-  ctx.lineCap = 'butt'  // 默认值
+  ctx.lineCap = 'butt' // 默认值
   ctx.beginPath()
   ctx.moveTo(130, 160)
   ctx.lineTo(180, 160)
@@ -93,7 +93,7 @@ export function setStyle(ctx) {
   ctx.strokeStyle = '#00AA00'
   ctx.lineWidth = 10
   ctx.lineJoin = 'miter'
-  ctx.miterLimit = 2  // 设置较小的斜接限制
+  ctx.miterLimit = 2 // 设置较小的斜接限制
   ctx.beginPath()
   ctx.moveTo(160, 190)
   ctx.lineTo(190, 220)
@@ -118,7 +118,7 @@ export function setStyle(ctx) {
   ctx.fillStyle = '#FF00FF'
   ctx.fillRect(10, 270, 100, 50)
 
-  ctx.globalAlpha = 1.0  // 恢复不透明
+  ctx.globalAlpha = 1.0 // 恢复不透明
   ctx.fillStyle = '#00FFFF'
   ctx.fillRect(120, 270, 100, 50)
 }
